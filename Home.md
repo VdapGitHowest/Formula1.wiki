@@ -25,9 +25,12 @@
 
 * een willekeurige races uit een renstal weergeven (uitbreiding)
 
-## Interne navigatie
+## Interne navigatie:
 
-Link naar de dev-sectie: [[devguides]]
+Link naar de dev-sectie: [[devguide]]
 
 
-## Externe linken
+## Externe linken:
+
+* [Github guides](https://guides.github.com)
+* [Formula 1 official](https://www.formula1.com)
